@@ -2,8 +2,8 @@
 
 ![image](https://github.com/MustafaAbozaina/GitHubSearchWithSwiftUI/assets/19491248/2d753fdb-46d2-4e7f-a8bf-f1aec03fa1d8)
 
-=> You can use this component throughout the class HorizontalPagingCarousel and this is the Constructor. 
-=> You can configure this component with the following options 
+# You can use this component throughout the class HorizontalPagingCarousel and this is the Constructor. 
+# You can configure this component with the following options 
 
 - Carousel Card Height 
 - Spacing between Cards 
