@@ -22,7 +22,6 @@
 
 
  
- How to use It {
 VStack {
                 HorizontalPagingCarousel(views: views,
                                          cardHeight: 138,
@@ -43,4 +42,4 @@ VStack {
                                  currentPage: $selectedIndex
                 )
                 .padding(.top, 8)
-            }`
+            }
