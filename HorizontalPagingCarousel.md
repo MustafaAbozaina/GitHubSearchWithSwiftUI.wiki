@@ -17,7 +17,7 @@
    - When Animation Completed 
 
 ### Example of using It
-`Swift
+`in 
  How to use It {
 VStack {
                 HorizontalPagingCarousel(views: views,
