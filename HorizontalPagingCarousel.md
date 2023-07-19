@@ -17,7 +17,8 @@
    - When Animation Completed 
 
 ### Example of using It
-` How to use It {
+`Swift
+ How to use It {
 VStack {
                 HorizontalPagingCarousel(views: views,
                                          cardHeight: 138,
