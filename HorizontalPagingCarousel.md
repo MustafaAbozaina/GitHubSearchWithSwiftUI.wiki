@@ -17,7 +17,7 @@
    - When Animation Completed 
 
 ### Example of using It
-` How to use It
+` How to use It {
 VStack {
                 HorizontalPagingCarousel(views: views,
                                          cardHeight: 138,
