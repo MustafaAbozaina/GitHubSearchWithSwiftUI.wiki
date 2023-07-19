@@ -17,11 +17,8 @@
    - When Animation Completed 
 
 ### Example of using It
-`
 
-
-
- 
+```Swift 
 VStack {
                 HorizontalPagingCarousel(views: views,
                                          cardHeight: 138,
@@ -43,3 +40,4 @@ VStack {
                 )
                 .padding(.top, 8)
             }
+```
