@@ -16,43 +16,25 @@
    - When scrolling ends 
    - When Animation Completed 
 
-`
-struct HorizontalPagingCarousel<ChildrenViews: View>: View {
-
-    let views: [ChildrenViews]
-    let spacingBetweenCards: CGFloat
-    let sideCardPortionWidth: CGFloat
-    let paddingToSuperView: CGFloat
-    let cardHeight: CGFloat
-    let currentCardIndex: ((Int) -> ())?
-    let tappedCardIndex: ((Int) -> ())?
-    let screenWidth: CGFloat
-    let onScrollStart: (() -> ())?
-    let onScrollEnd: (() -> ())?
-    let animationCompleted: (() -> ())?
-    
-    init(views: [ChildrenViews],
-         cardHeight: CGFloat,
-         spacingBetweenCards: CGFloat = 8,
-         sideCardPortionWidth: CGFloat = 8,
-         paddingToSuperView: CGFloat = 16,
-         screenWidth: CGFloat = UIScreen.calculatedWidth,
-         currentCardIndex: ((Int) -> ())?,
-         tappedCardIndex: ((Int) -> ())? = nil,
-         onScrollStart: (() -> ())? = nil,
-         onScrollEnd: (() -> ())? = nil,
-         animationCompleted: (() -> ())? = nil
-    ) {
-        self.views = views
-        self.cardHeight = cardHeight
-        self.currentCardIndex = currentCardIndex
-        self.tappedCardIndex = tappedCardIndex
-        self.paddingToSuperView = paddingToSuperView
-        self.screenWidth = screenWidth
-        self.spacingBetweenCards = spacingBetweenCards
-        self.sideCardPortionWidth = sideCardPortionWidth
-        self.onScrollStart = onScrollStart
-        self.onScrollEnd = onScrollEnd
-        self.animationCompleted = animationCompleted
-    }
-`
+### Example of using It
+`VStack {
+                HorizontalPagingCarousel(views: views,
+                                         cardHeight: 138,
+                                         spacingBetweenCards: 8,
+                                         sideCardPortionWidth: 8,
+                                         paddingToSuperView: 16,
+                                         currentCardIndex: { index in
+                    selectedIndex = index
+                }, tappedCardIndex: { index in
+                    
+                }, onScrollStart: {
+                    scrollviewObservable?.isScrolling = false
+                }, onScrollEnd: {
+                    scrollviewObservable?.isScrolling = true
+                })
+                LinesPageControl(numberOfPages: views.count,
+                                 lineWidth: 98,
+                                 currentPage: $selectedIndex
+                )
+                .padding(.top, 8)
+            }`
