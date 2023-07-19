@@ -16,7 +16,8 @@
    - When scrolling ends 
    - When Animation Completed 
 
-```struct HorizontalPagingCarousel<ChildrenViews: View>: View {
+`
+struct HorizontalPagingCarousel<ChildrenViews: View>: View {
 
     let views: [ChildrenViews]
     let spacingBetweenCards: CGFloat
@@ -53,4 +54,5 @@
         self.onScrollStart = onScrollStart
         self.onScrollEnd = onScrollEnd
         self.animationCompleted = animationCompleted
-    }```
+    }
+`
