@@ -9,7 +9,7 @@
 - Spacing between Cards 
 - The Side portion appears of the next or previous card 
 - How the space look like between the card and the Screen boundary 
-=> You have callbacks:-  
+- You have callbacks:-  
    - For the current Index of the card 
    - Tapped card index 
    - When scrolling starts
