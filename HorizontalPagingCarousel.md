@@ -2,6 +2,9 @@
 
 ![image](https://github.com/MustafaAbozaina/GitHubSearchWithSwiftUI/assets/19491248/2d753fdb-46d2-4e7f-a8bf-f1aec03fa1d8)
 
+https://github.com/MustafaAbozaina/GitHubSearchWithSwiftUI/assets/19491248/50b21b0f-cc09-456a-8908-a08fd94c9e2b
+
+
 ## You can use this component throughout the class HorizontalPagingCarousel.
 ## You can configure this component with the following options 
 
