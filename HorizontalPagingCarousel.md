@@ -17,7 +17,8 @@
    - When Animation Completed 
 
 ### Example of using It
-`VStack {
+` How to use It
+VStack {
                 HorizontalPagingCarousel(views: views,
                                          cardHeight: 138,
                                          spacingBetweenCards: 8,
