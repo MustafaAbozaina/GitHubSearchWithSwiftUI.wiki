@@ -17,7 +17,11 @@
    - When Animation Completed 
 
 ### Example of using It
-`in 
+`
+
+
+
+ 
  How to use It {
 VStack {
                 HorizontalPagingCarousel(views: views,
