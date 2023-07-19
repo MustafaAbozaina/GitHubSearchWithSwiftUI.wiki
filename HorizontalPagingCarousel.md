@@ -18,7 +18,7 @@
 
 ### Example of using It
 
-```Swift 
+```Javascript 
 VStack {
                 HorizontalPagingCarousel(views: views,
                                          cardHeight: 138,
